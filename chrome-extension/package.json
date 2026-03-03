@@ -34,7 +34,7 @@
     "dotenv": "^17.2.2",
     "html2canvas": "^1.4.1",
     "immer": "^10.1.1",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.1.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "zustand": "^5.0.8"
